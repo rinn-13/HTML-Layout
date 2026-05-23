@@ -1,0 +1,128 @@
+.wrap {
+    background: #C7DDB5;
+    width: 900px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.wrap .header {
+    background: #4B6043;
+    padding: 15px 10px;
+    color: white;
+    text-align: center;
+}
+
+.wrap .header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.wrap .header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.wrap .menu {
+    background: #87AB69;
+}
+
+.wrap .menu ul {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.wrap .menu ul li {
+    list-style: none;
+    display: inline-block;
+}
+
+.wrap .menu ul li a {
+    padding: 12px 18px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.wrap .menu ul li a:hover {
+    background: #6E8B50;
+    border-radius: 5px;
+}
+
+.badan {
+    overflow: hidden;
+}
+
+.sidebar {
+    background: #A3C585;
+    float: left;
+    width: 25%;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.sidebar b {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.sidebar-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-list li {
+    background: #C7DDB5;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.sidebar-list li a {
+    display: block;
+    padding: 9px;
+    color: #2E4E1F;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+.sidebar-list li a:hover {
+    background: #B0C89B;
+    color: #1E3512;
+}
+
+.wrap .badan .content {
+    background: white;
+    float: left;
+    width: 75%;
+    padding: 20px;
+    box-sizing: border-box;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.content-img {
+    float: left;
+    width: 50%;
+    margin: 0 10px 10px 0;
+    border-radius: 6px;
+}
+
+.wrap .footer {
+    background: #4B6043;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+.clear {
+    clear: both;
+}
